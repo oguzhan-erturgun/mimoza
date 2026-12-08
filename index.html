@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mimoza Patisserie – günlük taze butik pastalar, kruvasanlar, tatlılar ve kahveler.">
+<meta name="theme-color" content="#FAF6F0">
+<title>Mimoza Patisserie | Butik Pastane</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--cream:#FAF6F0;--chocolate:#3E2723;--pink:#E8B4B8;--gold:#D4A373;--white:#fff;--gray:#77716D;--shadow:0 10px 35px #3e272317}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:85px}body{font-family:Poppins,sans-serif;background:var(--cream);color:var(--chocolate);overflow-x:hidden}img{display:block;width:100%;object-fit:cover}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.container{width:min(1180px,90%);margin:auto}.section{padding:95px 0}.eyebrow{display:block;color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:600;margin-bottom:15px}.section-title{font:600 clamp(32px,4vw,48px) 'Playfair Display',serif;text-align:center;margin-bottom:15px}.section-subtitle{text-align:center;color:var(--gray);max-width:600px;margin:0 auto 45px;font-size:14px;line-height:1.8}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 25px;border-radius:50px;border:1px solid transparent;font-size:13px;transition:.3s;cursor:pointer}.btn-primary{background:var(--chocolate);color:white}.btn-primary:hover{background:var(--gold);transform:translateY(-3px)}
+.navbar{position:sticky;top:0;z-index:1000;background:#faf6f0f2;backdrop-filter:blur(14px);box-shadow:0 2px 20px #0000000a}.nav-inner{height:80px;display:flex;justify-content:space-between;align-items:center}.logo{font:700 28px 'Playfair Display',serif}.logo span,.footer-logo span{color:var(--gold)}.logo small{display:block;text-align:center;font:9px Poppins,sans-serif;letter-spacing:5px;margin-top:5px}.nav-links{display:flex;gap:27px;list-style:none}.nav-links a{font-size:12px;font-weight:500}.nav-links a:hover{color:var(--gold)}.nav-actions{display:flex;align-items:center;gap:15px}.cart-trigger,.menu-toggle{border:0;background:none;color:var(--chocolate);font-size:21px;cursor:pointer}.cart-trigger{position:relative;padding:8px}.cart-count{position:absolute;right:0;top:0;width:18px;height:18px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font-size:10px}.menu-toggle{display:none}
+.hero{min-height:650px;height:calc(100vh - 80px);max-height:850px;display:flex;align-items:center;background:linear-gradient(90deg,#231411c9,#23141126),url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=2000&q=85') center/cover}.hero-content{max-width:650px;color:white}.hero .eyebrow{color:var(--pink)}.hero h1{font:600 clamp(42px,6vw,76px)/1.12 'Playfair Display',serif;margin-bottom:23px}.hero h1 span{color:var(--pink);font-style:italic}.hero p{font-size:14px;line-height:1.9;max-width:490px;color:#ffffffdc;margin-bottom:30px}.hero-buttons{display:flex;gap:14px;flex-wrap:wrap}.btn-outline{border-color:white;color:white}.btn-outline:hover{background:white;color:var(--chocolate)}
+.about-grid,.custom-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-image{height:510px;position:relative}.about-image img,.custom-image img{height:100%;border-radius:180px 180px 15px 15px}.about-badge{position:absolute;right:-25px;bottom:35px;width:120px;height:120px;border-radius:50%;background:var(--pink);display:grid;place-items:center;text-align:center;font:17px 'Playfair Display',serif;transform:rotate(8deg)}.about-text h2,.contact-info h2{font:600 clamp(35px,4vw,48px)/1.2 'Playfair Display',serif;margin-bottom:22px}.about-text p,.contact-info>p{font-size:13px;line-height:2;color:var(--gray);margin-bottom:16px}.features{display:flex;gap:22px;flex-wrap:wrap;margin:25px 0}.feature{font-size:12px;display:flex;align-items:center;gap:8px}.feature i{color:var(--gold);font-size:20px}
+.menu-section,.contact-section{background:#f5eee6}.filter-buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:40px}.filter-btn{padding:10px 20px;border-radius:50px;border:1px solid #dfd4ca;background:transparent;color:var(--chocolate);font-size:12px;cursor:pointer}.filter-btn.active,.filter-btn:hover{background:var(--chocolate);color:white}.products-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:23px}.product-card{background:white;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);transition:.3s}.product-card:hover{transform:translateY(-7px)}.product-image{height:220px;position:relative;overflow:hidden}.product-image img{height:100%;transition:.4s}.product-card:hover img{transform:scale(1.07)}.product-tag{position:absolute;top:13px;left:13px;background:var(--pink);padding:6px 12px;border-radius:30px;font-size:10px}.product-info{padding:18px}.product-info h3{font:600 19px 'Playfair Display',serif;margin-bottom:8px}.product-info p{font-size:11px;color:var(--gray);line-height:1.7;min-height:38px}.product-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:16px}.product-price{font-size:16px;font-weight:700}.add-cart{width:39px;height:39px;border:0;border-radius:50%;background:var(--chocolate);color:white;cursor:pointer}.add-cart:hover{background:var(--gold)}
+.custom-section{background:var(--chocolate);color:white}.custom-image{height:540px}.custom-content h2{font:600 clamp(34px,4vw,45px)/1.2 'Playfair Display',serif;margin-bottom:18px}.custom-content>p{font-size:13px;color:#d4c6bd;line-height:1.9;margin-bottom:25px}.custom-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}.form-group{display:flex;flex-direction:column;gap:8px}.form-group.full,.custom-form button{grid-column:1/-1}.form-group label{font-size:11px;color:#e5d6ce}.form-group input,.form-group select,.form-group textarea{width:100%;padding:13px;border-radius:8px;border:1px solid #ffffff30;background:#ffffff12;color:white;font-size:12px;outline:none}.form-group option{color:var(--chocolate)}.form-group textarea{min-height:90px;resize:vertical}.custom-form button{background:var(--pink);color:var(--chocolate);border:0}.success-message{display:none;margin-top:18px;padding:18px;border:1px solid var(--pink);border-radius:10px;font-size:13px;line-height:1.8}.success-message.show{display:block}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}.review-card{background:white;padding:28px;border-radius:18px;box-shadow:var(--shadow)}.stars{color:var(--gold);letter-spacing:3px;margin-bottom:15px}.review-card>p{font-size:12px;line-height:1.9;color:var(--gray);margin-bottom:22px}.review-user{display:flex;align-items:center;gap:12px}.review-avatar{width:42px;height:42px;border-radius:50%;background:#f7e9e7;display:grid;place-items:center}.review-user h4{font-size:12px}.review-user small{font-size:10px;color:var(--gray)}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px}.contact-item{display:flex;gap:14px;margin:22px 0}.contact-icon{width:44px;height:44px;flex-shrink:0;border-radius:50%;background:var(--pink);display:grid;place-items:center}.contact-item h4{font-size:13px;margin-bottom:5px}.contact-item p{font-size:12px;color:var(--gray);line-height:1.7}.map-container{min-height:400px;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}.map-container iframe{width:100%;height:100%;min-height:400px;border:0}
+footer{background:#291916;color:white;padding:60px 0 23px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:45px;margin-bottom:45px}.footer-logo{font:30px 'Playfair Display',serif;margin-bottom:17px}.footer-about p,.footer-column li{font-size:12px;color:#c5b5ad;line-height:1.9}.footer-column h3{font:20px 'Playfair Display',serif;margin-bottom:18px}.footer-column ul{list-style:none}.footer-column li{margin-bottom:9px}.footer-column a:hover{color:var(--gold)}.social-links{display:flex;gap:11px;margin-top:20px}.social-links a{width:38px;height:38px;border-radius:50%;background:#ffffff19;display:grid;place-items:center}.social-links a:hover{background:var(--gold);color:var(--chocolate)}.copyright{text-align:center;border-top:1px solid #ffffff20;padding-top:22px;color:#b7a59b;font-size:11px}
+.cart-overlay{position:fixed;inset:0;background:#0008;z-index:1999;opacity:0;visibility:hidden;transition:.3s}.cart-overlay.active{opacity:1;visibility:visible}.cart-drawer{position:fixed;z-index:2000;right:-450px;top:0;height:100%;width:min(420px,100%);background:var(--cream);padding:23px;display:flex;flex-direction:column;transition:.35s}.cart-drawer.active{right:0}.cart-header{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid #e4d9ce}.cart-header h3{font:24px 'Playfair Display',serif}.close-cart{border:0;background:none;font-size:24px;cursor:pointer;color:var(--chocolate)}.cart-items{flex:1;overflow:auto;padding:18px 0}.cart-empty{text-align:center;color:var(--gray);padding:50px 10px}.cart-empty i{font-size:42px;color:var(--pink);margin-bottom:13px}.cart-item{display:flex;gap:12px;padding-bottom:17px;margin-bottom:17px;border-bottom:1px solid #e4d9ce}.cart-item img{width:72px;height:72px;border-radius:9px}.cart-item-info{flex:1}.cart-item-info h4{font:15px 'Playfair Display',serif;margin-bottom:6px}.cart-item-info strong{font-size:13px}.quantity-control{display:flex;align-items:center;gap:10px;margin-top:7px}.quantity-control button{width:25px;height:25px;border:0;border-radius:50%;background:var(--pink);cursor:pointer}.quantity-control span{font-size:12px}.cart-footer{border-top:1px solid #e4d9ce;padding-top:18px}.cart-total{display:flex;justify-content:space-between;font-weight:600;margin-bottom:18px}.whatsapp-btn{width:100%;padding:15px;border:0;border-radius:50px;background:#25d366;color:white;font-weight:600;cursor:pointer}.whatsapp-btn:disabled{opacity:.5;cursor:not-allowed}.toast{position:fixed;z-index:3000;bottom:22px;left:50%;transform:translate(-50%,100px);opacity:0;background:var(--chocolate);color:white;padding:13px 22px;border-radius:40px;font-size:12px;transition:.3s;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1000px){.products-grid{grid-template-columns:repeat(2,1fr)}.nav-links{gap:15px}.about-grid,.custom-grid{gap:35px}}
+@media(max-width:768px){.section{padding:70px 0}.nav-inner{height:72px}.menu-toggle{display:block}.nav-links{position:absolute;top:72px;left:0;width:100%;background:var(--cream);display:flex;flex-direction:column;gap:0;padding:0 5%;max-height:0;overflow:hidden;transition:.3s;box-shadow:0 10px 15px #0000000d}.nav-links.active{max-height:400px;padding:12px 5%}.nav-links li{width:100%}.nav-links a{display:block;padding:12px 0}.hero{height:calc(100svh - 72px);min-height:570px;background-position:60% center}.hero-content{text-align:center;margin:auto}.hero p{margin-left:auto;margin-right:auto}.hero-buttons{justify-content:center}.about-grid,.custom-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.about-image{height:420px;margin-right:15px}.custom-image{height:400px}.reviews-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}.footer-about{grid-column:1/-1}}
+@media(max-width:480px){.container{width:91%}.logo{font-size:24px}.hero h1{font-size:42px}.hero p{font-size:13px}.hero-buttons .btn{width:100%}.products-grid{grid-template-columns:1fr}.product-image{height:245px}.custom-form{grid-template-columns:1fr}.form-group.full,.custom-form button{grid-column:auto}.footer-grid{grid-template-columns:1fr}.footer-about{grid-column:auto}.about-badge{right:-8px;width:100px;height:100px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header class="navbar"><div class="container nav-inner">
+<a href="#home" class="logo">Mimoza<span>.</span><small>PATISSERIE</small></a>
+<nav><ul class="nav-links" id="navLinks">
+<li><a href="#home">Ana Sayfa</a></li><li><a href="#about">Hakkımızda</a></li><li><a href="#menu">Menü</a></li><li><a href="#custom">Özel Sipariş</a></li><li><a href="#contact">İletişim</a></li>
+</ul></nav>
+<div class="nav-actions"><button class="cart-trigger" id="openCart" aria-label="Sepeti aç"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cartCount">0</span></button><button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false"><i class="fa-solid fa-bars"></i></button></div>
+</div></header>
+
+<section class="hero" id="home"><div class="container"><div class="hero-content">
+<span class="eyebrow">Her Gün Taze, Her Gün Sevgiyle</span>
+<h1>Hayatın En Tatlı <span>Anlarını</span> Birlikte Kutlayalım.</h1>
+<p>Özenle hazırlanan butik pastalarımız, mis kokulu kruvasanlarımız ve eşsiz tatlılarımızla gününüze mutluluk katıyoruz.</p>
+<div class="hero-buttons"><a href="#menu" class="btn btn-primary">Menüyü İncele <i class="fa-solid fa-arrow-right"></i></a><a href="#custom" class="btn btn-outline">Özel Pasta Siparişi</a></div>
+</div></div></section>
+
+<section class="section" id="about"><div class="container about-grid">
+<div class="about-image"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=85" alt="Taze kruvasanlar" loading="lazy"><div class="about-badge">Sevgiyle<br>Hazırlandı</div></div>
+<div class="about-text"><span class="eyebrow">Bizim Hikâyemiz</span><h2>Küçük Bir Mutluluk, Büyük Bir Lezzet.</h2><p>Mimoza Patisserie, tatlıya duyulan sevgiden doğan özel bir hikâye. Her tarifimizde geleneksel pastacılık anlayışını modern dokunuşlarla buluşturuyoruz.</p><p>Günlük ve özenle seçilmiş malzemelerle hazırladığımız her ürün, sizin için özel olarak tasarlanıyor. Çünkü bizce mutluluk küçük detaylarda saklı.</p><div class="features"><div class="feature"><i class="fa-solid fa-heart"></i> El Yapımı</div><div class="feature"><i class="fa-solid fa-leaf"></i> Taze Ürünler</div><div class="feature"><i class="fa-solid fa-cake-candles"></i> Özel Tarifler</div></div><a href="#menu" class="btn btn-primary">Lezzetlerimizi Keşfet</a></div>
+</div></section>
+
+<section class="section menu-section" id="menu"><div class="container">
+<span class="eyebrow" style="text-align:center">Lezzet Koleksiyonumuz</span><h2 class="section-title">Günün En Tatlı Seçimleri</h2><p class="section-subtitle">Her biri özenle hazırlanan, taptaze ve benzersiz lezzetlerimizi keşfedin.</p>
+<div class="filter-buttons">
+<button class="filter-btn active" data-filter="all">Tümü</button><button class="filter-btn" data-filter="cakes">Yaş Pastalar</button><button class="filter-btn" data-filter="bakery">Kruvasan & Poğaça</button><button class="filter-btn" data-filter="desserts">Tatlılar</button><button class="filter-btn" data-filter="coffee">Kahveler</button>
+</div><div class="products-grid" id="productsGrid"></div>
+</div></section>
+
+<section class="section custom-section" id="custom"><div class="container custom-grid">
+<div class="custom-image"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85" alt="Özel tasarım pasta" loading="lazy"></div>
+<div class="custom-content"><span class="eyebrow">Size Özel Tasarımlar</span><h2>Hayalindeki Pastayı Birlikte Tasarlayalım.</h2><p>Doğum günü, nişan, yıldönümü veya en özel günleriniz için hayalinizdeki pastayı bize anlatın.</p>
+<form class="custom-form" id="customForm">
+<div class="form-group"><label for="customerName">Adınız Soyadınız</label><input id="customerName" required placeholder="Adınız Soyadınız"></div>
+<div class="form-group"><label for="customerPhone">Telefon Numaranız</label><input id="customerPhone" type="tel" required placeholder="05XX XXX XX XX"></div>
+<div class="form-group"><label for="cakeSize">Pasta Boyutu</label><select id="cakeSize" required><option value="">Kişi Sayısı</option><option>6 kişilik</option><option>10 kişilik</option><option>15 kişilik</option></select></div>
+<div class="form-group"><label for="cakeType">Pasta İçeriği</label><select id="cakeType" required><option value="">İçerik Seçiniz</option><option>Çikolatalı</option><option>Meyveli</option><option>Fıstıklı</option></select></div>
+<div class="form-group full"><label for="deliveryDate">Teslim Tarihi</label><input type="date" id="deliveryDate" required></div>
+<div class="form-group full"><label for="cakeNote">Pasta Üzerine Yazılacak Not / Ek İstek</label><textarea id="cakeNote" placeholder="Örneğin: İyi ki doğdun..."></textarea></div>
+<button type="submit" class="btn"><i class="fa-brands fa-whatsapp"></i> Sipariş Talebi Oluştur</button>
+</form><div class="success-message" id="successMessage"><i class="fa-solid fa-circle-check"></i><br>Sipariş talebiniz WhatsApp üzerinden iletilmek üzere hazırlandı.</div>
+</div></div></section>
+
+<section class="section" id="reviews"><div class="container"><span class="eyebrow" style="text-align:center">Mutlu Müşterilerimiz</span><h2 class="section-title">Tatlı Yorumlar</h2><p class="section-subtitle">Bizi tercih eden misafirlerimizin deneyimlerinden bazıları.</p>
+<div class="reviews-grid">
+<article class="review-card"><div class="stars">★★★★★</div><p>“Pastaları gerçekten harika! Hem görünümleri hem de lezzetleri beklentimin çok üzerindeydi. Kesinlikle tekrar sipariş vereceğim.”</p><div class="review-user"><div class="review-avatar"><i class="fa-solid fa-user"></i></div><div><h4>Ayşe Yılmaz</h4><small>Mutlu Müşteri</small></div></div></article>
+<article class="review-card"><div class="stars">★★★★★</div><p>“Doğum günü pastamızı tam istediğimiz gibi hazırladılar. Görünüşü de tadı da muhteşemdi. Emeği geçen herkese teşekkürler.”</p><div class="review-user"><div class="review-avatar"><i class="fa-solid fa-user"></i></div><div><h4>Elif Demir</h4><small>Mutlu Müşteri</small></div></div></article>
+<article class="review-card"><div class="stars">★★★★★</div><p>“Kruvasanları ve kahveleri çok başarılı. Ortamı da çok sıcak ve güzel. Kahve molalarımın vazgeçilmez adresi oldu.”</p><div class="review-user"><div class="review-avatar"><i class="fa-solid fa-user"></i></div><div><h4>Mehmet Kaya</h4><small>Mutlu Müşteri</small></div></div></article>
+</div></div></section>
+
+<section class="section contact-section" id="contact"><div class="container contact-grid">
+<div class="contact-info"><span class="eyebrow">Bize Ulaşın</span><h2>Bir Kahveye Bekleriz.</h2><p>Lezzetli bir mola vermek veya siparişleriniz hakkında bilgi almak için bizimle iletişime geçebilirsiniz.</p>
+<div class="contact-item"><div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div><div><h4>Adresimiz</h4><p>Adres bilgilerinizi buraya ekleyin.</p></div></div>
+<div class="contact-item"><div class="contact-icon"><i class="fa-solid fa-phone"></i></div><div><h4>Telefon</h4><p><a href="tel:+905000000000">0500 000 00 00</a></p></div></div>
+<div class="contact-item"><div class="contact-icon"><i class="fa-solid fa-clock"></i></div><div><h4>Çalışma Saatleri</h4><p>Pazartesi - Pazar<br>09:00 - 22:00</p></div></div>
+<div class="contact-item"><div class="contact-icon"><i class="fa-solid fa-envelope"></i></div><div><h4>E-posta</h4><p>info@mimozapatisserie.com</p></div></div>
+</div><div class="map-container"><iframe src="https://maps.google.com/maps?q=T%C3%BCrkiye&t=&z=5&ie=UTF8&iwloc=&output=embed" loading="lazy" title="İşletme konum haritası"></iframe></div>
+</div></section>
+
+<footer><div class="container"><div class="footer-grid">
+<div class="footer-about"><div class="footer-logo">Mimoza<span>.</span></div><p>Her dilimde sevgi, her lokmada mutluluk. Günlük taze üretim, özel tarifler ve unutulmaz lezzetlerle hayatınıza tat katıyoruz.</p><div class="social-links"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a><a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+<div class="footer-column"><h3>Hızlı Bağlantılar</h3><ul><li><a href="#home">Ana Sayfa</a></li><li><a href="#about">Hakkımızda</a></li><li><a href="#menu">Menümüz</a></li><li><a href="#custom">Özel Sipariş</a></li><li><a href="#contact">İletişim</a></li></ul></div>
+<div class="footer-column"><h3>Çalışma Saatleri</h3><ul><li>Pazartesi - Cuma: 09:00 - 22:00</li><li>Cumartesi: 09:00 - 22:00</li><li>Pazar: 10:00 - 21:00</li></ul></div>
+</div><div class="copyright">© <span id="year"></span> Mimoza Patisserie. Tüm Hakları Saklıdır.</div></div></footer>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Alışveriş sepeti">
+<div class="cart-header"><h3>Alışveriş Sepetim</h3><button class="close-cart" id="closeCart" aria-label="Sepeti kapat"><i class="fa-solid fa-xmark"></i></button></div>
+<div class="cart-items" id="cartItems"><div class="cart-empty"><i class="fa-solid fa-basket-shopping"></i><p>Sepetiniz henüz boş.</p></div></div>
+<div class="cart-footer"><div class="cart-total"><span>Toplam</span><span id="cartTotal">₺0</span></div><button class="whatsapp-btn" id="whatsappOrder" disabled><i class="fa-brands fa-whatsapp"></i> WhatsApp ile Siparişi Tamamla</button></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+// İşletme WhatsApp numarasını ülke koduyla, + işareti olmadan yazın.
+const WHATSAPP_NUMBER = "905000000000";
+
+// Ürün kataloğu: fiyatları ve görselleri işletmenize göre güncelleyin.
+const products = [
+{id:1,name:"Çikolatalı Pasta",category:"cakes",description:"Yoğun çikolata ve özel krema.",price:850,image:"https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85",tag:"Çok Sevilen"},
+{id:2,name:"Çilekli Pasta",category:"cakes",description:"Taze çilek ve hafif vanilyalı krema.",price:780,image:"https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=85",tag:"Favori"},
+{id:3,name:"Kruvasan",category:"bakery",description:"Tereyağlı, çıtır ve kat kat kruvasan.",price:120,image:"https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=85",tag:"Günlük"},
+{id:4,name:"Çikolatalı Kruvasan",category:"bakery",description:"Bol çikolatalı Fransız kruvasanı.",price:145,image:"https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=800&q=85",tag:"Yeni"},
+{id:5,name:"San Sebastian",category:"desserts",description:"İçi yumuşak, üzeri karamelize cheesecake.",price:190,image:"https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=800&q=85",tag:"Favori"},
+{id:6,name:"Makaron",category:"desserts",description:"Özel dolgulu Fransız makaronları.",price:85,image:"https://images.unsplash.com/photo-1569864358642-9d1684040f43?auto=format&fit=crop&w=800&q=85",tag:"El Yapımı"},
+{id:7,name:"Cappuccino",category:"coffee",description:"Yoğun espresso ve ipeksi süt köpüğü.",price:115,image:"https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=800&q=85",tag:"Taze"},
+{id:8,name:"Latte",category:"coffee",description:"Özenle hazırlanmış espresso ve süt.",price:125,image:"https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85",tag:"Popüler"}
+];
+
+let cart = [];
+const $ = id => document.getElementById(id);
+const productsGrid=$("productsGrid"), cartItems=$("cartItems"), cartCount=$("cartCount"), cartTotal=$("cartTotal");
+const cartDrawer=$("cartDrawer"), cartOverlay=$("cartOverlay"), whatsappOrder=$("whatsappOrder"), toast=$("toast");
+const formatPrice = value => new Intl.NumberFormat("tr-TR",{style:"currency",currency:"TRY",maximumFractionDigits:0}).format(value);
+
+// Ürün kartlarını seçilen kategoriye göre ekrana basar.
+function renderProducts(category="all"){
+ const list=category==="all"?products:products.filter(p=>p.category===category);
+ productsGrid.innerHTML="";
+ list.forEach(product=>{
+  const card=document.createElement("article");
+  card.className="product-card";
+  card.innerHTML=`<div class="product-image"><img src="${product.image}" alt="${product.name}" loading="lazy"><span class="product-tag">${product.tag}</span></div>
+  <div class="product-info"><h3>${product.name}</h3><p>${product.description}</p><div class="product-bottom"><span class="product-price">${formatPrice(product.price)}</span><button class="add-cart" data-id="${product.id}" aria-label="${product.name} sepete ekle"><i class="fa-solid fa-plus"></i></button></div></div>`;
+  productsGrid.appendChild(card);
+ });
+}
+
+// Kategori filtreleme butonları.
+document.querySelectorAll(".filter-btn").forEach(button=>button.addEventListener("click",()=>{
+ document.querySelectorAll(".filter-btn").forEach(b=>b.classList.remove("active"));
+ button.classList.add("active"); renderProducts(button.dataset.filter);
+}));
+
+// Ürünü sepete ekler; varsa miktarını bir artırır.
+function addToCart(id){
+ const product=products.find(p=>p.id===id); if(!product)return;
+ const existing=cart.find(item=>item.id===id);
+ if(existing)existing.quantity++; else cart.push({...product,quantity:1});
+ updateCart(); showToast(product.name+" sepete eklendi.");
+}
+productsGrid.addEventListener("click",event=>{
+ const button=event.target.closest(".add-cart"); if(button)addToCart(Number(button.dataset.id));
+});
+
+// Sepet toplamını, ürün sayısını ve panel içeriğini yeniler.
+function updateCart(){
+ cartCount.textContent=cart.reduce((sum,item)=>sum+item.quantity,0);
+ cartTotal.textContent=formatPrice(cart.reduce((sum,item)=>sum+item.price*item.quantity,0));
+ renderCartItems(); whatsappOrder.disabled=cart.length===0;
+}
+function renderCartItems(){
+ if(!cart.length){cartItems.innerHTML='<div class="cart-empty"><i class="fa-solid fa-basket-shopping"></i><p>Sepetiniz henüz boş.</p></div>';return;}
+ cartItems.innerHTML="";
+ cart.forEach(item=>{
+  const row=document.createElement("div");row.className="cart-item";
+  row.innerHTML=`<img src="${item.image}" alt="${item.name}"><div class="cart-item-info"><h4>${item.name}</h4><strong>${formatPrice(item.price*item.quantity)}</strong><div class="quantity-control"><button data-action="decrease" data-id="${item.id}" aria-label="Adedi azalt">−</button><span>${item.quantity}</span><button data-action="increase" data-id="${item.id}" aria-label="Adedi artır">+</button></div></div>`;
+  cartItems.appendChild(row);
+ });
+}
+
+// Sepetteki miktarı artırır veya azaltır; sıfıra inen ürünü kaldırır.
+cartItems.addEventListener("click",event=>{
+ const button=event.target.closest("button[data-action]");if(!button)return;
+ const id=Number(button.dataset.id),item=cart.find(p=>p.id===id);if(!item)return;
+ if(button.dataset.action==="increase")item.quantity++;
+ else{item.quantity--;if(item.quantity<=0)cart=cart.filter(p=>p.id!==id);}
+ updateCart();
+});
+
+// Sepet paneli açma ve kapatma.
+function openCart(){cartDrawer.classList.add("active");cartOverlay.classList.add("active");document.body.style.overflow="hidden";}
+function closeCart(){cartDrawer.classList.remove("active");cartOverlay.classList.remove("active");document.body.style.overflow="";}
+$("openCart").addEventListener("click",openCart);
+$("closeCart").addEventListener("click",closeCart);
+cartOverlay.addEventListener("click",closeCart);
+document.addEventListener("keydown",event=>{if(event.key==="Escape")closeCart();});
+
+// Sepetteki ürünleri WhatsApp mesajı olarak hazırlar.
+whatsappOrder.addEventListener("click",()=>{
+ if(!cart.length)return;
+ let message="Merhaba, sipariş vermek istiyorum.\n\n";
+ cart.forEach(item=>message+=`• ${item.name} x ${item.quantity} - ${formatPrice(item.price*item.quantity)}\n`);
+ const total=cart.reduce((sum,item)=>sum+item.price*item.quantity,0);
+ message+=`\nToplam: ${formatPrice(total)}\nSiparişimi onaylamak istiyorum.`;
+ window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,"_blank","noopener,noreferrer");
+});
+
+// Özel pasta formu: alanları doğrular ve WhatsApp sipariş mesajı oluşturur.
+const today=new Date();
+$("deliveryDate").min=[today.getFullYear(),String(today.getMonth()+1).padStart(2,"0"),String(today.getDate()).padStart(2,"0")].join("-");
+$("customForm").addEventListener("submit",event=>{
+ event.preventDefault();
+ const name=$("customerName").value.trim(),phone=$("customerPhone").value.trim();
+ const size=$("cakeSize").value,type=$("cakeType").value,date=$("deliveryDate").value,note=$("cakeNote").value.trim();
+ const digits=phone.replace(/\D/g,"");
+ if(digits.length<10||digits.length>15){showToast("Lütfen geçerli bir telefon numarası girin.");return;}
+ if(date<$("deliveryDate").min){showToast("Lütfen geçerli bir teslim tarihi seçin.");return;}
+ const message=`Merhaba, özel pasta siparişi vermek istiyorum.\n\nAd Soyad: ${name}\nTelefon: ${phone}\nPasta Boyutu: ${size}\nPasta İçeriği: ${type}\nTeslim Tarihi: ${date}\nPasta Notu: ${note||"Belirtilmedi"}`;
+ $("successMessage").classList.add("show");
+ window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`,"_blank","noopener,noreferrer");
+});
+
+// Mobil navigasyon menüsü.
+const menuToggle=$("menuToggle"),navLinks=$("navLinks");
+menuToggle.addEventListener("click",()=>{
+ const opened=navLinks.classList.toggle("active");
+ menuToggle.setAttribute("aria-expanded",String(opened));
+ menuToggle.innerHTML=opened?'<i class="fa-solid fa-xmark"></i>':'<i class="fa-solid fa-bars"></i>';
+});
+navLinks.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{
+ navLinks.classList.remove("active");menuToggle.setAttribute("aria-expanded","false");
+ menuToggle.innerHTML='<i class="fa-solid fa-bars"></i>';
+}));
+
+// Kısa süreli kullanıcı bildirimi.
+let toastTimer;
+function showToast(message){toast.textContent=message;toast.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove("show"),2600);}
+
+// Footer yılını günceller ve ilk ürün listesini yükler.
+$("year").textContent=new Date().getFullYear();
+renderProducts();updateCart();
+</script>
+</body>
+</html>
